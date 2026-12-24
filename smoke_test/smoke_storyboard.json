@@ -1,0 +1,96 @@
+{
+  "title": "CD-020 smoke test (SYNTHETIC DATA)",
+  "brand": "CLUELESS DESI",
+  "data": "smoke_points.csv",
+  "source": "Source: SYNTHETIC smoke-test data (not real)",
+  "transition": 0.3,
+  "beats": [
+    {
+      "type": "title_hook",
+      "duration": 1.5,
+      "headline": "Every Smoke Point In India",
+      "highlight_words": [
+        "SMOKE"
+      ],
+      "badge": "300 TEST POINTS",
+      "subtitle": "A pipeline smoke test",
+      "mascot": {
+        "pose": "curious_pointing",
+        "position": "right",
+        "height": 300,
+        "bottom": 1230
+      }
+    },
+    {
+      "type": "map_zoom",
+      "duration": 1.4,
+      "from": "india",
+      "camera": "data",
+      "headline": "Zooming In",
+      "caption": "Smooth camera zoom across the map"
+    },
+    {
+      "type": "pin_drop",
+      "duration": 1.8,
+      "counter_label": "points mapped",
+      "caption": "Pins drop one by one with a live counter",
+      "mascot": {
+        "pose": "curious_pointing",
+        "position": "left",
+        "height": 280
+      }
+    },
+    {
+      "type": "heatmap_reveal",
+      "duration": 1.6,
+      "hotspots": [
+        "North Hub",
+        "West Hub",
+        "South Hub"
+      ],
+      "caption": "Density heatmap reveals the hotspots",
+      "mascot": {
+        "pose": "shocked_mindblown",
+        "position": "left",
+        "height": 270
+      }
+    },
+    {
+      "type": "bar_comparison",
+      "duration": 1.5,
+      "headline": "Points By Cluster",
+      "group_by": "category",
+      "top_n": 5,
+      "caption": "Animated comparison bars"
+    },
+    {
+      "type": "stat_callout",
+      "duration": 1.1,
+      "value": "count",
+      "label": "Total points",
+      "subtitle": "Synthetic smoke-test rows",
+      "background": "map",
+      "mascot": {
+        "pose": "proud_stat",
+        "position": "right",
+        "height": 280
+      }
+    },
+    {
+      "type": "outro_cta",
+      "duration": 1.1,
+      "headline": "Follow Clueless Desi",
+      "headline_lines": [
+        "FOLLOW",
+        "CLUELESS DESI"
+      ],
+      "cta": "FOR MORE DATA REELS",
+      "subtitle": "Smoke test complete",
+      "mascot": {
+        "pose": "waving_outro",
+        "position": "left",
+        "height": 320
+      }
+    }
+  ]
+}

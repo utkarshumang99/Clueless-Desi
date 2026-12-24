@@ -1,0 +1,186 @@
+{
+  "task": "CD-020",
+  "version": "v01",
+  "date": "20261225",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16"
+  },
+  "colors": {
+    "bg_dark_navy": "#0B0F1A",
+    "map_surface": "#141E30",
+    "primary_accent_saffron": "#FF9F1C",
+    "secondary_accent_cyan": "#00E5FF",
+    "alert_highlight_coral": "#FF4D6D",
+    "primary_text": "#F8FAFC",
+    "muted_text": "#94A3B8"
+  },
+  "mascot_colors": {
+    "body_light": "#8EA4B8",
+    "body_shade": "#6D8399",
+    "wing_bars": "#2C3A47",
+    "neck_sheen_teal": "#16A085",
+    "neck_sheen_violet": "#8E44AD",
+    "feet_and_beak": "#F39C12"
+  },
+  "fonts": {
+    "display_hook_headline": {
+      "family": "Anton",
+      "style": "Regular",
+      "size_px": 92,
+      "line_height_px": 100,
+      "file": "/usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf"
+    },
+    "data_stat_number": {
+      "family": "JetBrains Mono",
+      "style": "ExtraBold",
+      "variable_weight": 800,
+      "size_px": 104,
+      "file": "/usr/share/fonts/truetype/sand-box/google/JetBrains Mono/JetBrainsMono-VariableFont_wght.ttf",
+      "note": "Variable font; set weight axis to 800 (ExtraBold). Tabular monospace digits."
+    },
+    "label_source_caption": {
+      "family": "Inter",
+      "style": "Medium",
+      "variable_weight": 500,
+      "size_px": "24-28",
+      "file": "/usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf",
+      "note": "Variable font; set weight axis to 500 (Medium)."
+    },
+    "hud_mono_labels": {
+      "family": "JetBrains Mono",
+      "style": "Medium",
+      "size_px": "18-22",
+      "file": "/usr/share/fonts/truetype/sand-box/google/JetBrains Mono/JetBrainsMono-VariableFont_wght.ttf"
+    },
+    "guide_subheading": {
+      "family": "Space Grotesk",
+      "style": "Bold",
+      "size_px": 28,
+      "file": "/usr/share/fonts/truetype/sand-box/google/Space Grotesk/SpaceGrotesk-VariableFont_wght.ttf",
+      "note": "Used only for the style-guide annotation text, optional for the reel."
+    }
+  },
+  "safe_zones": {
+    "top": {
+      "x": [
+        0,
+        1080
+      ],
+      "y": [
+        0,
+        220
+      ],
+      "reserved_for": "status bar / Reels header"
+    },
+    "bottom": {
+      "x": [
+        0,
+        1080
+      ],
+      "y": [
+        1520,
+        1920
+      ],
+      "reserved_for": "caption, audio bar, username"
+    },
+    "right": {
+      "x": [
+        920,
+        1080
+      ],
+      "y": [
+        220,
+        1520
+      ],
+      "reserved_for": "Like / Comment / Share / More icons"
+    },
+    "active_content_and_mascot": {
+      "x": [
+        60,
+        900
+      ],
+      "y": [
+        240,
+        1500
+      ]
+    }
+  },
+  "layout_on_style_frame": {
+    "hook_headline": {
+      "x": 72,
+      "y_top_line": 340,
+      "y_second_line": 440
+    },
+    "stat_callout_card": {
+      "x": [
+        72,
+        888
+      ],
+      "y": [
+        624,
+        900
+      ],
+      "radius_px": 28,
+      "fill": "#141E30",
+      "fill_opacity": 0.88,
+      "border": "#FF9F1C",
+      "border_px": 3
+    },
+    "font_pairing_panel": {
+      "x": [
+        72,
+        888
+      ],
+      "y": [
+        920,
+        1132
+      ]
+    },
+    "color_palette_strip": {
+      "x": [
+        72,
+        888
+      ],
+      "y": [
+        1148,
+        1276
+      ]
+    },
+    "mascot_proud_stat": {
+      "x": [
+        70,
+        269
+      ],
+      "y": [
+        1286,
+        1492
+      ],
+      "size": [
+        199,
+        206
+      ]
+    }
+  },
+  "mascot": {
+    "concept": "Clueless Desi kabootar: original cheeky Indian street pigeon mascot with tiny round chashma (gold-rimmed black spectacles), flat vector sticker style with bold dark outline",
+    "format": "PNG, RGBA, 1024x1024, transparent background, centered with about 72 px padding",
+    "poses": {
+      "curious_pointing": "/workspace/team/outputs/CD-020/mascot/CD-020_mascot_curious-pointing_v01_20261225.png",
+      "shocked_mindblown": "/workspace/team/outputs/CD-020/mascot/CD-020_mascot_shocked-mindblown_v01_20261225.png",
+      "proud_stat": "/workspace/team/outputs/CD-020/mascot/CD-020_mascot_proud-stat_v01_20261225.png",
+      "waving_outro": "/workspace/team/outputs/CD-020/mascot/CD-020_mascot_waving-outro_v01_20261225.png"
+    },
+    "recommended_height_px_on_1080x1920": [
+      200,
+      320
+    ]
+  },
+  "style_frame": "/workspace/team/outputs/CD-020/mascot/CD-020_style-frame_hud-guide_v01_20261225.png",
+  "notes": [
+    "All numbers on the style frame are placeholders (00,000). No real dataset counts.",
+    "Safe-zone guides and annotations are for the guide frame only; do not render them in the reel.",
+    "Draft for review. Nothing posted."
+  ]
+}

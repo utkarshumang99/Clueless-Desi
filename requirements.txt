@@ -1,0 +1,5 @@
+# All preinstalled on the box; no extra installs needed.
+# System: ffmpeg / ffprobe 7.1 (libx264, aac)
+Pillow==13.0.0
+numpy==2.5.5
+scipy==1.18.1
