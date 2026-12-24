@@ -1,0 +1,132 @@
+{
+  "title": "Every Temple in India (41,624 OSM-Mapped)",
+  "brand": "CLUELESS DESI",
+  "data": "/workspace/team/outputs/CD-020/research/india_hindu_temples.csv",
+  "mascot_dir": "/workspace/team/outputs/CD-020/mascot",
+  "source": "Data: OpenStreetMap + HDX (Dec 2026)",
+  "bpm": 120,
+  "transition": 0.3,
+  "beats": [
+    {
+      "type": "title_hook",
+      "duration": 4.3,
+      "headline": "Every Temple In India",
+      "highlight_words": [
+        "TEMPLE"
+      ],
+      "badge": "41,624 OSM-MAPPED",
+      "subtitle": "How far is 1 route across them all?",
+      "mascot": {
+        "pose": "curious_pointing",
+        "position": "right",
+        "height": 300,
+        "bottom": 1230
+      }
+    },
+    {
+      "type": "map_zoom",
+      "duration": 5.3,
+      "from": "india",
+      "camera": "data",
+      "headline": "41,624 Temples",
+      "caption": "OpenStreetMap data across 35 states & UTs"
+    },
+    {
+      "type": "pin_drop",
+      "duration": 9.3,
+      "counter_label": "temples mapped",
+      "caption": "The dots draw India's outline on their own",
+      "mascot": {
+        "pose": "curious_pointing",
+        "position": "left",
+        "height": 270
+      }
+    },
+    {
+      "type": "stat_callout",
+      "duration": 7.3,
+      "value": "~374,510 km",
+      "label": "Approx. route distance",
+      "subtitle": "97% of the way to the Moon (384,400 km)",
+      "background": "map",
+      "mascot": {
+        "pose": "shocked_mindblown",
+        "position": "right",
+        "height": 280
+      }
+    },
+    {
+      "type": "stat_callout",
+      "duration": 6.3,
+      "value": "312 DAYS",
+      "label": "Non-stop at 50 km/h",
+      "subtitle": "9.3x around Earth's equator before darshan",
+      "background": "map",
+      "mascot": {
+        "pose": "shocked_mindblown",
+        "position": "left",
+        "height": 270
+      }
+    },
+    {
+      "type": "heatmap_reveal",
+      "duration": 8.3,
+      "hotspots": [
+        "Kerala: 8,142",
+        "Tamil Nadu: 4,784",
+        "Maharashtra: 3,850"
+      ],
+      "caption": "Wait -- look where the map glows brightest",
+      "mascot": {
+        "pose": "shocked_mindblown",
+        "position": "left",
+        "height": 260
+      }
+    },
+    {
+      "type": "bar_comparison",
+      "duration": 8.3,
+      "headline": "Top 5 Mapped States",
+      "group_by": "state",
+      "top_n": 5,
+      "caption": "Kerala leads at 8,142 vs UP at 1,356"
+    },
+    {
+      "type": "stat_callout",
+      "duration": 6.3,
+      "value": "51.5%",
+      "label": "In 5 southern states",
+      "subtitle": "21,418 of 41,624 -- denser OSM volunteer mapping",
+      "background": "map",
+      "mascot": {
+        "pose": "proud_stat",
+        "position": "right",
+        "height": 280
+      }
+    },
+    {
+      "type": "map_zoom",
+      "duration": 3.8,
+      "from": "data",
+      "camera": "india",
+      "headline": "Real Total Is Higher",
+      "caption": "Did OpenStreetMap miss your city's temple?"
+    },
+    {
+      "type": "outro_cta",
+      "duration": 3.5,
+      "headline": "Which India Map Next?",
+      "headline_lines": [
+        "WHICH INDIA",
+        "MAP NEXT?"
+      ],
+      "cta": "COMMENT YOUR CITY OR IDEA",
+      "subtitle": "Follow @clueless_desi for more data reels",
+      "mascot": {
+        "pose": "waving_outro",
+        "position": "left",
+        "height": 310
+      }
+    }
+  ]
+}

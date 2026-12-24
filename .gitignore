@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Caches and temp render files
+cache/
+.render_tmp/
+**/.render_tmp/
+
+# Generated media outputs
+*.mp4
+*.wav
+*.mp3
+
+# OS / editor
+.DS_Store
+smoke_test/smoke_contact_sheet*.png
+smoke_test/mascot/
